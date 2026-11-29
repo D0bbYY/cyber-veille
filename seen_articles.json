@@ -121,16 +121,6 @@
     "https://thedfirreport.com/?p=50572"
   ],
   "CrowdStrike Blog": [
-    "https://www.crowdstrike.com/?p=927257",
-    "https://www.crowdstrike.com/?p=393926",
-    "https://www.crowdstrike.com/?p=197747",
-    "https://www.crowdstrike.com/?p=314407",
-    "https://www.crowdstrike.com/?p=450703",
-    "https://www.crowdstrike.com/?p=308333",
-    "https://www.crowdstrike.com/?p=162755",
-    "https://www.crowdstrike.com/?p=250925",
-    "https://www.crowdstrike.com/?p=525733",
-    "https://www.crowdstrike.com/?p=202414",
     "https://www.crowdstrike.com/?p=723247",
     "https://www.crowdstrike.com/?p=442405",
     "https://www.crowdstrike.com/?p=505968",
@@ -270,7 +260,17 @@
     "https://www.crowdstrike.com/?p=224116",
     "https://www.crowdstrike.com/?p=126916",
     "https://www.crowdstrike.com/?p=508699",
-    "https://www.crowdstrike.com/?p=828263"
+    "https://www.crowdstrike.com/?p=828263",
+    "https://www.crowdstrike.com/?p=437655",
+    "https://www.crowdstrike.com/?p=766781",
+    "https://www.crowdstrike.com/?p=929572",
+    "https://www.crowdstrike.com/?p=834661",
+    "https://www.crowdstrike.com/?p=572721",
+    "https://www.crowdstrike.com/?p=230510",
+    "https://www.crowdstrike.com/?p=744640",
+    "https://www.crowdstrike.com/?p=754575",
+    "https://www.crowdstrike.com/?p=353212",
+    "https://www.crowdstrike.com/?p=486816"
   ],
   "Unit 42 – Palo Alto": [
     "https://unit42.paloaltonetworks.com/?p=179395",
@@ -370,7 +370,6 @@
     "https://unit42.paloaltonetworks.com/?p=190215"
   ],
   "Microsoft Security Blog": [
-    "https://www.microsoft.com/en-us/security/blog/?p=147277",
     "https://www.microsoft.com/en-us/security/blog/?p=148228",
     "https://www.microsoft.com/en-us/security/blog/?p=148144",
     "https://www.microsoft.com/en-us/security/blog/?p=148262",
@@ -519,7 +518,8 @@
     "https://www.microsoft.com/en-us/security/blog/?p=151026",
     "https://www.microsoft.com/en-us/security/blog/?p=151039",
     "https://www.microsoft.com/en-us/security/blog/?p=151158",
-    "https://www.microsoft.com/en-us/security/blog/?p=151105"
+    "https://www.microsoft.com/en-us/security/blog/?p=151105",
+    "https://www.microsoft.com/en-us/security/blog/?p=151199"
   ],
   "Splunk Threat Research": [
     "https://www.splunk.com/en_us/blog/security/top-50-cybersecurity-threats.html",
