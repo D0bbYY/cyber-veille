@@ -121,16 +121,6 @@
     "https://thedfirreport.com/?p=50572"
   ],
   "CrowdStrike Blog": [
-    "https://www.crowdstrike.com/?p=761037",
-    "https://www.crowdstrike.com/?p=488233",
-    "https://www.crowdstrike.com/?p=339351",
-    "https://www.crowdstrike.com/?p=769578",
-    "https://www.crowdstrike.com/?p=517806",
-    "https://www.crowdstrike.com/?p=956012",
-    "https://www.crowdstrike.com/?p=266619",
-    "https://www.crowdstrike.com/?p=576916",
-    "https://www.crowdstrike.com/?p=145853",
-    "https://www.crowdstrike.com/?p=215717",
     "https://www.crowdstrike.com/?p=720645",
     "https://www.crowdstrike.com/?p=591572",
     "https://www.crowdstrike.com/?p=489660",
@@ -270,7 +260,17 @@
     "https://www.crowdstrike.com/?p=967391",
     "https://www.crowdstrike.com/?p=681677",
     "https://www.crowdstrike.com/?p=507202",
-    "https://www.crowdstrike.com/?p=410956"
+    "https://www.crowdstrike.com/?p=410956",
+    "https://www.crowdstrike.com/?p=148398",
+    "https://www.crowdstrike.com/?p=828679",
+    "https://www.crowdstrike.com/?p=303548",
+    "https://www.crowdstrike.com/?p=478098",
+    "https://www.crowdstrike.com/?p=985732",
+    "https://www.crowdstrike.com/?p=489879",
+    "https://www.crowdstrike.com/?p=665262",
+    "https://www.crowdstrike.com/?p=255488",
+    "https://www.crowdstrike.com/?p=643793",
+    "https://www.crowdstrike.com/?p=721601"
   ],
   "Unit 42 – Palo Alto": [
     "https://unit42.paloaltonetworks.com/?p=179395",
@@ -367,7 +367,8 @@
     "https://unit42.paloaltonetworks.com/?p=189953",
     "https://unit42.paloaltonetworks.com/?p=190007",
     "https://unit42.paloaltonetworks.com/?p=190150",
-    "https://unit42.paloaltonetworks.com/?p=190215"
+    "https://unit42.paloaltonetworks.com/?p=190215",
+    "https://unit42.paloaltonetworks.com/?p=190246"
   ],
   "Microsoft Security Blog": [
     "https://www.microsoft.com/en-us/security/blog/?p=148228",
