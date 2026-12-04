@@ -105,7 +105,8 @@
     "ai-security-detection-rules-coding-agents-mcp",
     "prompt-injection-detection-ai-agents",
     "detection-rule-tuning-elastic-workflows",
-    "ai-alert-triage-auto-close-soc-cases"
+    "ai-alert-triage-auto-close-soc-cases",
+    "aws-remediation-workflows-analyst-approval"
   ],
   "DFIR Report": [
     "https://thedfirreport.com/?p=50133",
@@ -123,16 +124,6 @@
     "https://thedfirreport.com/?p=50572"
   ],
   "CrowdStrike Blog": [
-    "https://www.crowdstrike.com/?p=545521",
-    "https://www.crowdstrike.com/?p=745090",
-    "https://www.crowdstrike.com/?p=270106",
-    "https://www.crowdstrike.com/?p=162073",
-    "https://www.crowdstrike.com/?p=153680",
-    "https://www.crowdstrike.com/?p=234648",
-    "https://www.crowdstrike.com/?p=415698",
-    "https://www.crowdstrike.com/?p=434386",
-    "https://www.crowdstrike.com/?p=298706",
-    "https://www.crowdstrike.com/?p=722551",
     "https://www.crowdstrike.com/?p=216044",
     "https://www.crowdstrike.com/?p=157429",
     "https://www.crowdstrike.com/?p=211015",
@@ -272,7 +263,17 @@
     "https://www.crowdstrike.com/?p=531154",
     "https://www.crowdstrike.com/?p=646749",
     "https://www.crowdstrike.com/?p=446229",
-    "https://www.crowdstrike.com/?p=465285"
+    "https://www.crowdstrike.com/?p=465285",
+    "https://www.crowdstrike.com/?p=487315",
+    "https://www.crowdstrike.com/?p=898118",
+    "https://www.crowdstrike.com/?p=606045",
+    "https://www.crowdstrike.com/?p=922920",
+    "https://www.crowdstrike.com/?p=567194",
+    "https://www.crowdstrike.com/?p=146231",
+    "https://www.crowdstrike.com/?p=237499",
+    "https://www.crowdstrike.com/?p=678819",
+    "https://www.crowdstrike.com/?p=804349",
+    "https://www.crowdstrike.com/?p=599936"
   ],
   "Unit 42 – Palo Alto": [
     "https://unit42.paloaltonetworks.com/?p=179395",
