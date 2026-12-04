@@ -104,7 +104,8 @@
     "ai-soc-agents-alertzero-workers",
     "ai-security-detection-rules-coding-agents-mcp",
     "prompt-injection-detection-ai-agents",
-    "detection-rule-tuning-elastic-workflows"
+    "detection-rule-tuning-elastic-workflows",
+    "ai-alert-triage-auto-close-soc-cases"
   ],
   "DFIR Report": [
     "https://thedfirreport.com/?p=50133",
@@ -122,16 +123,6 @@
     "https://thedfirreport.com/?p=50572"
   ],
   "CrowdStrike Blog": [
-    "https://www.crowdstrike.com/?p=255207",
-    "https://www.crowdstrike.com/?p=161919",
-    "https://www.crowdstrike.com/?p=408129",
-    "https://www.crowdstrike.com/?p=556560",
-    "https://www.crowdstrike.com/?p=777198",
-    "https://www.crowdstrike.com/?p=547292",
-    "https://www.crowdstrike.com/?p=508917",
-    "https://www.crowdstrike.com/?p=916911",
-    "https://www.crowdstrike.com/?p=454987",
-    "https://www.crowdstrike.com/?p=316475",
     "https://www.crowdstrike.com/?p=927878",
     "https://www.crowdstrike.com/?p=222827",
     "https://www.crowdstrike.com/?p=784236",
@@ -271,7 +262,17 @@
     "https://www.crowdstrike.com/?p=882224",
     "https://www.crowdstrike.com/?p=665243",
     "https://www.crowdstrike.com/?p=637014",
-    "https://www.crowdstrike.com/?p=567038"
+    "https://www.crowdstrike.com/?p=567038",
+    "https://www.crowdstrike.com/?p=772093",
+    "https://www.crowdstrike.com/?p=937148",
+    "https://www.crowdstrike.com/?p=164027",
+    "https://www.crowdstrike.com/?p=416996",
+    "https://www.crowdstrike.com/?p=618104",
+    "https://www.crowdstrike.com/?p=635792",
+    "https://www.crowdstrike.com/?p=648267",
+    "https://www.crowdstrike.com/?p=885501",
+    "https://www.crowdstrike.com/?p=481109",
+    "https://www.crowdstrike.com/?p=862375"
   ],
   "Unit 42 – Palo Alto": [
     "https://unit42.paloaltonetworks.com/?p=179395",
@@ -373,10 +374,10 @@
     "https://unit42.paloaltonetworks.com/?p=190403",
     "https://unit42.paloaltonetworks.com/?p=189936",
     "https://unit42.paloaltonetworks.com/?p=190855",
-    "https://unit42.paloaltonetworks.com/?p=190752"
+    "https://unit42.paloaltonetworks.com/?p=190752",
+    "https://unit42.paloaltonetworks.com/?p=190876"
   ],
   "Microsoft Security Blog": [
-    "https://www.microsoft.com/en-us/security/blog/?p=148301",
     "https://www.microsoft.com/en-us/security/blog/2026/06/17/beyond-the-benchmark-advancing-security-at-ai-speed/",
     "https://www.microsoft.com/en-us/security/blog/2026/06/17/forrester-names-microsoft-a-leader-in-the-2026-extended-detection-and-response-platforms-wave-report/",
     "https://www.microsoft.com/en-us/security/blog/2026/06/17/postinstall-payload-inside-mastra-npm-supply-chain-compromise/",
@@ -525,7 +526,8 @@
     "https://www.microsoft.com/en-us/security/blog/?p=151199",
     "https://www.microsoft.com/en-us/security/blog/?p=151097",
     "https://www.microsoft.com/en-us/security/blog/?p=151089",
-    "https://www.microsoft.com/en-us/security/blog/?p=151256"
+    "https://www.microsoft.com/en-us/security/blog/?p=151256",
+    "https://www.microsoft.com/en-us/security/blog/?p=151169"
   ],
   "Splunk Threat Research": [
     "https://www.splunk.com/en_us/blog/security/top-50-cybersecurity-threats.html",
