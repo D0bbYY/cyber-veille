@@ -106,7 +106,8 @@
     "prompt-injection-detection-ai-agents",
     "detection-rule-tuning-elastic-workflows",
     "ai-alert-triage-auto-close-soc-cases",
-    "aws-remediation-workflows-analyst-approval"
+    "aws-remediation-workflows-analyst-approval",
+    "github-threat-detection-identity-tokens-cicd"
   ],
   "DFIR Report": [
     "https://thedfirreport.com/?p=50133",
@@ -124,16 +125,6 @@
     "https://thedfirreport.com/?p=50572"
   ],
   "CrowdStrike Blog": [
-    "https://www.crowdstrike.com/?p=437655",
-    "https://www.crowdstrike.com/?p=766781",
-    "https://www.crowdstrike.com/?p=929572",
-    "https://www.crowdstrike.com/?p=834661",
-    "https://www.crowdstrike.com/?p=572721",
-    "https://www.crowdstrike.com/?p=230510",
-    "https://www.crowdstrike.com/?p=744640",
-    "https://www.crowdstrike.com/?p=754575",
-    "https://www.crowdstrike.com/?p=353212",
-    "https://www.crowdstrike.com/?p=486816",
     "https://www.crowdstrike.com/?p=857535",
     "https://www.crowdstrike.com/?p=137000",
     "https://www.crowdstrike.com/?p=774582",
@@ -273,7 +264,17 @@
     "https://www.crowdstrike.com/?p=633681",
     "https://www.crowdstrike.com/?p=704296",
     "https://www.crowdstrike.com/?p=209540",
-    "https://www.crowdstrike.com/?p=760859"
+    "https://www.crowdstrike.com/?p=760859",
+    "https://www.crowdstrike.com/?p=171000",
+    "https://www.crowdstrike.com/?p=574271",
+    "https://www.crowdstrike.com/?p=977991",
+    "https://www.crowdstrike.com/?p=300754",
+    "https://www.crowdstrike.com/?p=836272",
+    "https://www.crowdstrike.com/?p=827021",
+    "https://www.crowdstrike.com/?p=852858",
+    "https://www.crowdstrike.com/?p=335704",
+    "https://www.crowdstrike.com/?p=652633",
+    "https://www.crowdstrike.com/?p=971235"
   ],
   "Unit 42 – Palo Alto": [
     "https://unit42.paloaltonetworks.com/?p=179395",
@@ -376,7 +377,8 @@
     "https://unit42.paloaltonetworks.com/?p=189936",
     "https://unit42.paloaltonetworks.com/?p=190855",
     "https://unit42.paloaltonetworks.com/?p=190752",
-    "https://unit42.paloaltonetworks.com/?p=190876"
+    "https://unit42.paloaltonetworks.com/?p=190876",
+    "https://unit42.paloaltonetworks.com/?p=190995"
   ],
   "Microsoft Security Blog": [
     "https://www.microsoft.com/en-us/security/blog/2026/06/17/beyond-the-benchmark-advancing-security-at-ai-speed/",
