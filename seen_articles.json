@@ -126,16 +126,6 @@
     "https://thedfirreport.com/?p=50572"
   ],
   "CrowdStrike Blog": [
-    "https://www.crowdstrike.com/?p=148398",
-    "https://www.crowdstrike.com/?p=828679",
-    "https://www.crowdstrike.com/?p=303548",
-    "https://www.crowdstrike.com/?p=478098",
-    "https://www.crowdstrike.com/?p=985732",
-    "https://www.crowdstrike.com/?p=489879",
-    "https://www.crowdstrike.com/?p=665262",
-    "https://www.crowdstrike.com/?p=255488",
-    "https://www.crowdstrike.com/?p=643793",
-    "https://www.crowdstrike.com/?p=721601",
     "https://www.crowdstrike.com/?p=840463",
     "https://www.crowdstrike.com/?p=636956",
     "https://www.crowdstrike.com/?p=195072",
@@ -275,7 +265,17 @@
     "https://www.crowdstrike.com/?p=585137",
     "https://www.crowdstrike.com/?p=809227",
     "https://www.crowdstrike.com/?p=319606",
-    "https://www.crowdstrike.com/?p=160836"
+    "https://www.crowdstrike.com/?p=160836",
+    "https://www.crowdstrike.com/?p=756757",
+    "https://www.crowdstrike.com/?p=954824",
+    "https://www.crowdstrike.com/?p=136573",
+    "https://www.crowdstrike.com/?p=170882",
+    "https://www.crowdstrike.com/?p=848989",
+    "https://www.crowdstrike.com/?p=202154",
+    "https://www.crowdstrike.com/?p=839046",
+    "https://www.crowdstrike.com/?p=179344",
+    "https://www.crowdstrike.com/?p=875753",
+    "https://www.crowdstrike.com/?p=627464"
   ],
   "Unit 42 – Palo Alto": [
     "https://unit42.paloaltonetworks.com/?p=179395",
@@ -555,6 +555,7 @@
     "https://www.splunk.com/en_us/blog/security/splunk-security-content-for-threat-detection-response-august-recap.html",
     "https://www.splunk.com/en_us/blog/security/splunk-security-content-for-threat-detection-response-september-2026-recap.html",
     "https://www.splunk.com/en_us/blog/security/splunk-security-content-for-threat-detection-response-october-recap.html",
-    "https://www.splunk.com/en_us/blog/security/splunk-security-content-for-threat-detection-response-november-2026-update.html"
+    "https://www.splunk.com/en_us/blog/security/splunk-security-content-for-threat-detection-response-november-2026-update.html",
+    "https://www.splunk.com/en_us/blog/security/python-re-skinned-keeping-the-steal-braodo-s-latest-python-loader-and-obfuscation.html"
   ]
 }
