@@ -108,7 +108,8 @@
     "ai-alert-triage-auto-close-soc-cases",
     "aws-remediation-workflows-analyst-approval",
     "github-threat-detection-identity-tokens-cicd",
-    "machine-learning-threat-detection"
+    "machine-learning-threat-detection",
+    "nemesiis-iis2bleed-detection"
   ],
   "DFIR Report": [
     "https://thedfirreport.com/?p=50133",
@@ -126,16 +127,6 @@
     "https://thedfirreport.com/?p=50572"
   ],
   "CrowdStrike Blog": [
-    "https://www.crowdstrike.com/?p=840463",
-    "https://www.crowdstrike.com/?p=636956",
-    "https://www.crowdstrike.com/?p=195072",
-    "https://www.crowdstrike.com/?p=959124",
-    "https://www.crowdstrike.com/?p=605185",
-    "https://www.crowdstrike.com/?p=691417",
-    "https://www.crowdstrike.com/?p=861577",
-    "https://www.crowdstrike.com/?p=210888",
-    "https://www.crowdstrike.com/?p=977782",
-    "https://www.crowdstrike.com/?p=929676",
     "https://www.crowdstrike.com/?p=710798",
     "https://www.crowdstrike.com/?p=272802",
     "https://www.crowdstrike.com/?p=530098",
@@ -275,7 +266,17 @@
     "https://www.crowdstrike.com/?p=839046",
     "https://www.crowdstrike.com/?p=179344",
     "https://www.crowdstrike.com/?p=875753",
-    "https://www.crowdstrike.com/?p=627464"
+    "https://www.crowdstrike.com/?p=627464",
+    "https://www.crowdstrike.com/?p=526379",
+    "https://www.crowdstrike.com/?p=106354",
+    "https://www.crowdstrike.com/?p=798732",
+    "https://www.crowdstrike.com/?p=442967",
+    "https://www.crowdstrike.com/?p=183319",
+    "https://www.crowdstrike.com/?p=454709",
+    "https://www.crowdstrike.com/?p=374143",
+    "https://www.crowdstrike.com/?p=984189",
+    "https://www.crowdstrike.com/?p=175086",
+    "https://www.crowdstrike.com/?p=972641"
   ],
   "Unit 42 – Palo Alto": [
     "https://unit42.paloaltonetworks.com/?p=179395",
@@ -379,7 +380,9 @@
     "https://unit42.paloaltonetworks.com/?p=190855",
     "https://unit42.paloaltonetworks.com/?p=190752",
     "https://unit42.paloaltonetworks.com/?p=190876",
-    "https://unit42.paloaltonetworks.com/?p=190995"
+    "https://unit42.paloaltonetworks.com/?p=190995",
+    "https://unit42.paloaltonetworks.com/?p=191085",
+    "https://unit42.paloaltonetworks.com/?p=191098"
   ],
   "Microsoft Security Blog": [
     "https://www.microsoft.com/en-us/security/blog/2026/06/17/forrester-names-microsoft-a-leader-in-the-2026-extended-detection-and-response-platforms-wave-report/",
