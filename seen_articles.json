@@ -111,7 +111,9 @@
     "machine-learning-threat-detection",
     "nemesiis-iis2bleed-detection",
     "nemesiis-post-exploitation-hunting-iis",
-    "phantompulse-blockchain-c2-powershell"
+    "phantompulse-blockchain-c2-powershell",
+    "linux-ransomware-protection-yara-memory-scanning",
+    "agentic-attack-endpoint-telemetry-detection"
   ],
   "DFIR Report": [
     "https://thedfirreport.com/?p=50133",
@@ -129,16 +131,6 @@
     "https://thedfirreport.com/?p=50572"
   ],
   "CrowdStrike Blog": [
-    "https://www.crowdstrike.com/?p=239951",
-    "https://www.crowdstrike.com/?p=217236",
-    "https://www.crowdstrike.com/?p=555275",
-    "https://www.crowdstrike.com/?p=218897",
-    "https://www.crowdstrike.com/?p=788540",
-    "https://www.crowdstrike.com/?p=270359",
-    "https://www.crowdstrike.com/?p=531154",
-    "https://www.crowdstrike.com/?p=646749",
-    "https://www.crowdstrike.com/?p=446229",
-    "https://www.crowdstrike.com/?p=465285",
     "https://www.crowdstrike.com/?p=487315",
     "https://www.crowdstrike.com/?p=898118",
     "https://www.crowdstrike.com/?p=606045",
@@ -278,7 +270,17 @@
     "https://www.crowdstrike.com/?p=802569",
     "https://www.crowdstrike.com/?p=184849",
     "https://www.crowdstrike.com/?p=947490",
-    "https://www.crowdstrike.com/?p=372158"
+    "https://www.crowdstrike.com/?p=372158",
+    "https://www.crowdstrike.com/?p=721479",
+    "https://www.crowdstrike.com/?p=918907",
+    "https://www.crowdstrike.com/?p=548783",
+    "https://www.crowdstrike.com/?p=860996",
+    "https://www.crowdstrike.com/?p=446487",
+    "https://www.crowdstrike.com/?p=517200",
+    "https://www.crowdstrike.com/?p=145975",
+    "https://www.crowdstrike.com/?p=794824",
+    "https://www.crowdstrike.com/?p=442191",
+    "https://www.crowdstrike.com/?p=481847"
   ],
   "Unit 42 – Palo Alto": [
     "https://unit42.paloaltonetworks.com/?p=179395",
@@ -387,7 +389,6 @@
     "https://unit42.paloaltonetworks.com/?p=191098"
   ],
   "Microsoft Security Blog": [
-    "https://www.microsoft.com/en-us/security/blog/2026/06/17/postinstall-payload-inside-mastra-npm-supply-chain-compromise/",
     "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-accelerating-cyberattacks%E2%80%94here%E2%80%99s-how-to-stay-ahead/4528592",
     "https://www.microsoft.com/en-us/security/blog/?p=148247",
     "https://www.microsoft.com/en-us/security/blog/2026/06/17/crypto-clipper-uses-tor-worm-like-propagation-for-persistence-control/",
@@ -536,7 +537,8 @@
     "https://www.microsoft.com/en-us/security/blog/?p=151256",
     "https://www.microsoft.com/en-us/security/blog/?p=151169",
     "https://www.microsoft.com/en-us/security/blog/?p=151281",
-    "https://www.microsoft.com/en-us/security/blog/?p=151316"
+    "https://www.microsoft.com/en-us/security/blog/?p=151316",
+    "https://www.microsoft.com/en-us/security/blog/?p=151319"
   ],
   "Splunk Threat Research": [
     "https://www.splunk.com/en_us/blog/security/top-50-cybersecurity-threats.html",
