@@ -109,7 +109,9 @@
     "aws-remediation-workflows-analyst-approval",
     "github-threat-detection-identity-tokens-cicd",
     "machine-learning-threat-detection",
-    "nemesiis-iis2bleed-detection"
+    "nemesiis-iis2bleed-detection",
+    "nemesiis-post-exploitation-hunting-iis",
+    "phantompulse-blockchain-c2-powershell"
   ],
   "DFIR Report": [
     "https://thedfirreport.com/?p=50133",
@@ -127,16 +129,6 @@
     "https://thedfirreport.com/?p=50572"
   ],
   "CrowdStrike Blog": [
-    "https://www.crowdstrike.com/?p=772093",
-    "https://www.crowdstrike.com/?p=937148",
-    "https://www.crowdstrike.com/?p=164027",
-    "https://www.crowdstrike.com/?p=416996",
-    "https://www.crowdstrike.com/?p=618104",
-    "https://www.crowdstrike.com/?p=635792",
-    "https://www.crowdstrike.com/?p=648267",
-    "https://www.crowdstrike.com/?p=885501",
-    "https://www.crowdstrike.com/?p=481109",
-    "https://www.crowdstrike.com/?p=862375",
     "https://www.crowdstrike.com/?p=239951",
     "https://www.crowdstrike.com/?p=217236",
     "https://www.crowdstrike.com/?p=555275",
@@ -276,7 +268,17 @@
     "https://www.crowdstrike.com/?p=215013",
     "https://www.crowdstrike.com/?p=602915",
     "https://www.crowdstrike.com/?p=992774",
-    "https://www.crowdstrike.com/?p=154051"
+    "https://www.crowdstrike.com/?p=154051",
+    "https://www.crowdstrike.com/?p=769156",
+    "https://www.crowdstrike.com/?p=148106",
+    "https://www.crowdstrike.com/?p=283100",
+    "https://www.crowdstrike.com/?p=294220",
+    "https://www.crowdstrike.com/?p=111152",
+    "https://www.crowdstrike.com/?p=701862",
+    "https://www.crowdstrike.com/?p=802569",
+    "https://www.crowdstrike.com/?p=184849",
+    "https://www.crowdstrike.com/?p=947490",
+    "https://www.crowdstrike.com/?p=372158"
   ],
   "Unit 42 – Palo Alto": [
     "https://unit42.paloaltonetworks.com/?p=179395",
@@ -385,7 +387,6 @@
     "https://unit42.paloaltonetworks.com/?p=191098"
   ],
   "Microsoft Security Blog": [
-    "https://www.microsoft.com/en-us/security/blog/2026/06/17/forrester-names-microsoft-a-leader-in-the-2026-extended-detection-and-response-platforms-wave-report/",
     "https://www.microsoft.com/en-us/security/blog/2026/06/17/postinstall-payload-inside-mastra-npm-supply-chain-compromise/",
     "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-accelerating-cyberattacks%E2%80%94here%E2%80%99s-how-to-stay-ahead/4528592",
     "https://www.microsoft.com/en-us/security/blog/?p=148247",
@@ -534,7 +535,8 @@
     "https://www.microsoft.com/en-us/security/blog/?p=151089",
     "https://www.microsoft.com/en-us/security/blog/?p=151256",
     "https://www.microsoft.com/en-us/security/blog/?p=151169",
-    "https://www.microsoft.com/en-us/security/blog/?p=151281"
+    "https://www.microsoft.com/en-us/security/blog/?p=151281",
+    "https://www.microsoft.com/en-us/security/blog/?p=151316"
   ],
   "Splunk Threat Research": [
     "https://www.splunk.com/en_us/blog/security/top-50-cybersecurity-threats.html",
