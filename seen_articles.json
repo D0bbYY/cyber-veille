@@ -131,16 +131,6 @@
     "https://thedfirreport.com/?p=50572"
   ],
   "CrowdStrike Blog": [
-    "https://www.crowdstrike.com/?p=487315",
-    "https://www.crowdstrike.com/?p=898118",
-    "https://www.crowdstrike.com/?p=606045",
-    "https://www.crowdstrike.com/?p=922920",
-    "https://www.crowdstrike.com/?p=567194",
-    "https://www.crowdstrike.com/?p=146231",
-    "https://www.crowdstrike.com/?p=237499",
-    "https://www.crowdstrike.com/?p=678819",
-    "https://www.crowdstrike.com/?p=804349",
-    "https://www.crowdstrike.com/?p=599936",
     "https://www.crowdstrike.com/?p=684196",
     "https://www.crowdstrike.com/?p=313292",
     "https://www.crowdstrike.com/?p=105058",
@@ -280,7 +270,17 @@
     "https://www.crowdstrike.com/?p=145975",
     "https://www.crowdstrike.com/?p=794824",
     "https://www.crowdstrike.com/?p=442191",
-    "https://www.crowdstrike.com/?p=481847"
+    "https://www.crowdstrike.com/?p=481847",
+    "https://www.crowdstrike.com/?p=418073",
+    "https://www.crowdstrike.com/?p=914206",
+    "https://www.crowdstrike.com/?p=188763",
+    "https://www.crowdstrike.com/?p=390969",
+    "https://www.crowdstrike.com/?p=389818",
+    "https://www.crowdstrike.com/?p=292882",
+    "https://www.crowdstrike.com/?p=188730",
+    "https://www.crowdstrike.com/?p=174164",
+    "https://www.crowdstrike.com/?p=370398",
+    "https://www.crowdstrike.com/?p=314353"
   ],
   "Unit 42 – Palo Alto": [
     "https://unit42.paloaltonetworks.com/?p=179395",
@@ -389,8 +389,6 @@
     "https://unit42.paloaltonetworks.com/?p=191098"
   ],
   "Microsoft Security Blog": [
-    "https://techcommunity.microsoft.com/blog/microsoft-entra-blog/ai-is-accelerating-cyberattacks%E2%80%94here%E2%80%99s-how-to-stay-ahead/4528592",
-    "https://www.microsoft.com/en-us/security/blog/?p=148247",
     "https://www.microsoft.com/en-us/security/blog/2026/06/17/crypto-clipper-uses-tor-worm-like-propagation-for-persistence-control/",
     "https://www.microsoft.com/en-us/security/blog/?p=148272",
     "https://www.microsoft.com/en-us/security/blog/?p=148364",
@@ -538,7 +536,9 @@
     "https://www.microsoft.com/en-us/security/blog/?p=151169",
     "https://www.microsoft.com/en-us/security/blog/?p=151281",
     "https://www.microsoft.com/en-us/security/blog/?p=151316",
-    "https://www.microsoft.com/en-us/security/blog/?p=151319"
+    "https://www.microsoft.com/en-us/security/blog/?p=151319",
+    "https://www.microsoft.com/en-us/security/blog/?p=151381",
+    "https://www.microsoft.com/en-us/security/blog/?p=151358"
   ],
   "Splunk Threat Research": [
     "https://www.splunk.com/en_us/blog/security/top-50-cybersecurity-threats.html",
